@@ -1,0 +1,5 @@
+embeddings {
+  tensor_name: "resnet50_ncm_embeddings:00000"
+  metadata_path: "00000/resnet50_ncm_embeddings\\metadata.tsv"
+  tensor_path: "00000/resnet50_ncm_embeddings\\tensors.tsv"
+}

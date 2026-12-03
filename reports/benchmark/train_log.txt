@@ -1,0 +1,174 @@
+Device : cpu
+50 classes | train 150 | val 50 | test 50
+
+>>> cnn_scratch
+  [cnn_scratch] epoch   1/30 | loss 4.089 | train 0.033 | val top1 0.040 top5 0.140 | 7.4s
+  [cnn_scratch] epoch   2/30 | loss 3.812 | train 0.053 | val top1 0.020 top5 0.100 | 7.1s
+  [cnn_scratch] epoch   3/30 | loss 3.711 | train 0.060 | val top1 0.060 top5 0.080 | 7.1s
+  [cnn_scratch] epoch   4/30 | loss 3.642 | train 0.113 | val top1 0.020 top5 0.120 | 7.0s
+  [cnn_scratch] epoch   5/30 | loss 3.615 | train 0.160 | val top1 0.040 top5 0.200 | 7.8s
+  [cnn_scratch] epoch   6/30 | loss 3.580 | train 0.220 | val top1 0.060 top5 0.180 | 8.7s
+  [cnn_scratch] epoch   7/30 | loss 3.498 | train 0.233 | val top1 0.060 top5 0.260 | 18.3s
+  [cnn_scratch] epoch   8/30 | loss 3.462 | train 0.227 | val top1 0.060 top5 0.240 | 17.4s
+  [cnn_scratch] epoch   9/30 | loss 3.438 | train 0.213 | val top1 0.060 top5 0.220 | 19.4s
+  [cnn_scratch] epoch  10/30 | loss 3.369 | train 0.240 | val top1 0.080 top5 0.220 | 11.6s
+  [cnn_scratch] epoch  11/30 | loss 3.373 | train 0.267 | val top1 0.100 top5 0.240 | 12.4s
+  [cnn_scratch] epoch  12/30 | loss 3.320 | train 0.253 | val top1 0.080 top5 0.240 | 15.1s
+  [cnn_scratch] epoch  13/30 | loss 3.308 | train 0.207 | val top1 0.040 top5 0.200 | 15.0s
+  [cnn_scratch] epoch  14/30 | loss 3.268 | train 0.260 | val top1 0.100 top5 0.180 | 15.2s
+  [cnn_scratch] epoch  15/30 | loss 3.238 | train 0.267 | val top1 0.100 top5 0.200 | 15.7s
+  [cnn_scratch] epoch  16/30 | loss 3.254 | train 0.280 | val top1 0.080 top5 0.200 | 15.4s
+  [cnn_scratch] epoch  17/30 | loss 3.226 | train 0.280 | val top1 0.100 top5 0.220 | 15.1s
+  [cnn_scratch] epoch  18/30 | loss 3.185 | train 0.273 | val top1 0.120 top5 0.240 | 15.1s
+  [cnn_scratch] epoch  19/30 | loss 3.225 | train 0.313 | val top1 0.120 top5 0.280 | 15.0s
+  [cnn_scratch] epoch  20/30 | loss 3.181 | train 0.340 | val top1 0.120 top5 0.220 | 15.5s
+  [cnn_scratch] epoch  21/30 | loss 3.141 | train 0.360 | val top1 0.120 top5 0.280 | 11.4s
+  [cnn_scratch] epoch  22/30 | loss 3.128 | train 0.407 | val top1 0.120 top5 0.240 | 15.6s
+  [cnn_scratch] epoch  23/30 | loss 3.116 | train 0.367 | val top1 0.100 top5 0.280 | 16.0s
+  [cnn_scratch] epoch  24/30 | loss 3.083 | train 0.380 | val top1 0.120 top5 0.260 | 15.2s
+  [cnn_scratch] epoch  25/30 | loss 3.109 | train 0.387 | val top1 0.120 top5 0.260 | 15.8s
+  [cnn_scratch] epoch  26/30 | loss 3.135 | train 0.400 | val top1 0.120 top5 0.280 | 15.3s
+  [cnn_scratch] early stopping (pas d'amélioration depuis 8 epochs)
+
+>>> resnet18_frozen
+  [resnet18_frozen] epoch   1/30 | loss 4.308 | train 0.020 | val top1 0.000 top5 0.120 | 14.2s
+  [resnet18_frozen] epoch   2/30 | loss 4.068 | train 0.040 | val top1 0.040 top5 0.080 | 14.1s
+  [resnet18_frozen] epoch   3/30 | loss 3.953 | train 0.100 | val top1 0.060 top5 0.100 | 14.1s
+  [resnet18_frozen] epoch   4/30 | loss 3.846 | train 0.120 | val top1 0.020 top5 0.160 | 8.0s
+  [resnet18_frozen] epoch   5/30 | loss 3.696 | train 0.180 | val top1 0.040 top5 0.200 | 6.1s
+  [resnet18_frozen] epoch   6/30 | loss 3.536 | train 0.187 | val top1 0.060 top5 0.200 | 6.7s
+  [resnet18_frozen] epoch   7/30 | loss 3.494 | train 0.207 | val top1 0.060 top5 0.240 | 15.1s
+  [resnet18_frozen] epoch   8/30 | loss 3.379 | train 0.313 | val top1 0.060 top5 0.200 | 14.2s
+  [resnet18_frozen] epoch   9/30 | loss 3.399 | train 0.327 | val top1 0.120 top5 0.200 | 13.7s
+  [resnet18_frozen] epoch  10/30 | loss 3.279 | train 0.387 | val top1 0.100 top5 0.260 | 13.8s
+  [resnet18_frozen] epoch  11/30 | loss 3.171 | train 0.427 | val top1 0.060 top5 0.260 | 13.6s
+  [resnet18_frozen] epoch  12/30 | loss 3.108 | train 0.447 | val top1 0.060 top5 0.260 | 13.9s
+  [resnet18_frozen] epoch  13/30 | loss 3.111 | train 0.493 | val top1 0.080 top5 0.220 | 13.8s
+  [resnet18_frozen] epoch  14/30 | loss 2.983 | train 0.480 | val top1 0.080 top5 0.240 | 13.5s
+  [resnet18_frozen] epoch  15/30 | loss 2.996 | train 0.473 | val top1 0.080 top5 0.280 | 13.6s
+  [resnet18_frozen] epoch  16/30 | loss 2.939 | train 0.500 | val top1 0.080 top5 0.300 | 13.5s
+  [resnet18_frozen] epoch  17/30 | loss 2.848 | train 0.527 | val top1 0.100 top5 0.280 | 13.5s
+  [resnet18_frozen] early stopping (pas d'amélioration depuis 8 epochs)
+
+>>> resnet18_finetune
+  [resnet18_finetune] epoch   1/30 | loss 4.301 | train 0.113 | val top1 0.000 top5 0.120 | 25.9s
+  [resnet18_finetune] epoch   2/30 | loss 3.753 | train 0.347 | val top1 0.060 top5 0.200 | 24.6s
+  [resnet18_finetune] epoch   3/30 | loss 3.407 | train 0.527 | val top1 0.080 top5 0.260 | 24.1s
+  [resnet18_finetune] epoch   4/30 | loss 3.006 | train 0.760 | val top1 0.140 top5 0.400 | 24.3s
+  [resnet18_finetune] epoch   5/30 | loss 2.664 | train 0.880 | val top1 0.140 top5 0.340 | 23.6s
+  [resnet18_finetune] epoch   6/30 | loss 2.303 | train 0.940 | val top1 0.140 top5 0.380 | 23.4s
+  [resnet18_finetune] epoch   7/30 | loss 2.094 | train 0.953 | val top1 0.160 top5 0.380 | 23.3s
+  [resnet18_finetune] epoch   8/30 | loss 1.823 | train 0.973 | val top1 0.180 top5 0.420 | 23.1s
+  [resnet18_finetune] epoch   9/30 | loss 1.660 | train 0.987 | val top1 0.180 top5 0.440 | 23.6s
+  [resnet18_finetune] epoch  10/30 | loss 1.504 | train 0.993 | val top1 0.200 top5 0.420 | 24.6s
+  [resnet18_finetune] epoch  11/30 | loss 1.353 | train 0.993 | val top1 0.220 top5 0.400 | 23.2s
+  [resnet18_finetune] epoch  12/30 | loss 1.215 | train 1.000 | val top1 0.220 top5 0.400 | 23.8s
+  [resnet18_finetune] epoch  13/30 | loss 1.116 | train 1.000 | val top1 0.220 top5 0.420 | 23.9s
+  [resnet18_finetune] epoch  14/30 | loss 1.081 | train 1.000 | val top1 0.220 top5 0.440 | 23.8s
+  [resnet18_finetune] epoch  15/30 | loss 1.032 | train 1.000 | val top1 0.220 top5 0.380 | 23.4s
+  [resnet18_finetune] epoch  16/30 | loss 0.974 | train 1.000 | val top1 0.220 top5 0.380 | 23.6s
+  [resnet18_finetune] epoch  17/30 | loss 0.946 | train 1.000 | val top1 0.240 top5 0.420 | 23.4s
+  [resnet18_finetune] epoch  18/30 | loss 0.942 | train 1.000 | val top1 0.240 top5 0.420 | 23.4s
+  [resnet18_finetune] epoch  19/30 | loss 0.919 | train 1.000 | val top1 0.240 top5 0.420 | 23.2s
+  [resnet18_finetune] epoch  20/30 | loss 0.888 | train 1.000 | val top1 0.240 top5 0.400 | 23.6s
+  [resnet18_finetune] epoch  21/30 | loss 0.878 | train 1.000 | val top1 0.240 top5 0.420 | 18.5s
+  [resnet18_finetune] epoch  22/30 | loss 0.901 | train 1.000 | val top1 0.220 top5 0.420 | 9.7s
+  [resnet18_finetune] epoch  23/30 | loss 0.860 | train 1.000 | val top1 0.240 top5 0.420 | 9.6s
+  [resnet18_finetune] epoch  24/30 | loss 0.881 | train 1.000 | val top1 0.240 top5 0.420 | 17.3s
+  [resnet18_finetune] epoch  25/30 | loss 0.859 | train 1.000 | val top1 0.240 top5 0.420 | 23.0s
+  [resnet18_finetune] early stopping (pas d'amélioration depuis 8 epochs)
+
+>>> efficientnet_b0_frozen
+  [efficientnet_b0_frozen] epoch   1/30 | loss 3.994 | train 0.100 | val top1 0.080 top5 0.240 | 9.5s
+  [efficientnet_b0_frozen] epoch   2/30 | loss 3.762 | train 0.220 | val top1 0.100 top5 0.200 | 9.6s
+  [efficientnet_b0_frozen] epoch   3/30 | loss 3.534 | train 0.387 | val top1 0.120 top5 0.240 | 9.7s
+  [efficientnet_b0_frozen] epoch   4/30 | loss 3.347 | train 0.467 | val top1 0.100 top5 0.340 | 9.5s
+  [efficientnet_b0_frozen] epoch   5/30 | loss 3.228 | train 0.573 | val top1 0.140 top5 0.300 | 9.6s
+  [efficientnet_b0_frozen] epoch   6/30 | loss 3.104 | train 0.640 | val top1 0.160 top5 0.320 | 10.0s
+  [efficientnet_b0_frozen] epoch   7/30 | loss 2.904 | train 0.680 | val top1 0.180 top5 0.320 | 9.6s
+  [efficientnet_b0_frozen] epoch   8/30 | loss 2.783 | train 0.687 | val top1 0.200 top5 0.300 | 9.5s
+  [efficientnet_b0_frozen] epoch   9/30 | loss 2.715 | train 0.713 | val top1 0.200 top5 0.300 | 9.7s
+  [efficientnet_b0_frozen] epoch  10/30 | loss 2.607 | train 0.707 | val top1 0.200 top5 0.280 | 9.6s
+  [efficientnet_b0_frozen] epoch  11/30 | loss 2.538 | train 0.747 | val top1 0.200 top5 0.320 | 9.5s
+  [efficientnet_b0_frozen] epoch  12/30 | loss 2.421 | train 0.760 | val top1 0.220 top5 0.300 | 9.7s
+  [efficientnet_b0_frozen] epoch  13/30 | loss 2.355 | train 0.760 | val top1 0.180 top5 0.300 | 9.7s
+  [efficientnet_b0_frozen] epoch  14/30 | loss 2.311 | train 0.767 | val top1 0.180 top5 0.300 | 9.6s
+  [efficientnet_b0_frozen] epoch  15/30 | loss 2.277 | train 0.773 | val top1 0.180 top5 0.280 | 9.8s
+  [efficientnet_b0_frozen] epoch  16/30 | loss 2.253 | train 0.787 | val top1 0.160 top5 0.280 | 9.7s
+  [efficientnet_b0_frozen] epoch  17/30 | loss 2.145 | train 0.793 | val top1 0.160 top5 0.280 | 9.9s
+  [efficientnet_b0_frozen] epoch  18/30 | loss 2.096 | train 0.787 | val top1 0.180 top5 0.280 | 9.7s
+  [efficientnet_b0_frozen] epoch  19/30 | loss 2.085 | train 0.787 | val top1 0.180 top5 0.280 | 9.8s
+  [efficientnet_b0_frozen] epoch  20/30 | loss 2.061 | train 0.793 | val top1 0.200 top5 0.280 | 9.8s
+  [efficientnet_b0_frozen] early stopping (pas d'amélioration depuis 8 epochs)
+
+>>> efficientnet_b0_finetune
+  [efficientnet_b0_finetune] epoch   1/30 | loss 3.960 | train 0.080 | val top1 0.040 top5 0.160 | 22.5s
+  [efficientnet_b0_finetune] epoch   2/30 | loss 3.742 | train 0.247 | val top1 0.040 top5 0.240 | 23.4s
+  [efficientnet_b0_finetune] epoch   3/30 | loss 3.482 | train 0.473 | val top1 0.080 top5 0.300 | 25.7s
+  [efficientnet_b0_finetune] epoch   4/30 | loss 3.284 | train 0.673 | val top1 0.120 top5 0.320 | 24.5s
+  [efficientnet_b0_finetune] epoch   5/30 | loss 3.058 | train 0.800 | val top1 0.140 top5 0.360 | 25.0s
+  [efficientnet_b0_finetune] epoch   6/30 | loss 2.876 | train 0.913 | val top1 0.120 top5 0.380 | 24.5s
+  [efficientnet_b0_finetune] epoch   7/30 | loss 2.580 | train 0.940 | val top1 0.140 top5 0.400 | 25.6s
+  [efficientnet_b0_finetune] epoch   8/30 | loss 2.305 | train 0.953 | val top1 0.160 top5 0.400 | 23.0s
+  [efficientnet_b0_finetune] epoch   9/30 | loss 2.182 | train 0.960 | val top1 0.180 top5 0.420 | 22.6s
+  [efficientnet_b0_finetune] epoch  10/30 | loss 1.941 | train 0.967 | val top1 0.180 top5 0.400 | 22.4s
+  [efficientnet_b0_finetune] epoch  11/30 | loss 1.736 | train 0.987 | val top1 0.160 top5 0.440 | 22.3s
+  [efficientnet_b0_finetune] epoch  12/30 | loss 1.607 | train 0.993 | val top1 0.140 top5 0.440 | 22.7s
+  [efficientnet_b0_finetune] epoch  13/30 | loss 1.440 | train 0.993 | val top1 0.180 top5 0.420 | 22.4s
+  [efficientnet_b0_finetune] epoch  14/30 | loss 1.362 | train 1.000 | val top1 0.160 top5 0.440 | 22.6s
+  [efficientnet_b0_finetune] epoch  15/30 | loss 1.271 | train 1.000 | val top1 0.160 top5 0.460 | 16.0s
+  [efficientnet_b0_finetune] epoch  16/30 | loss 1.189 | train 1.000 | val top1 0.160 top5 0.460 | 11.2s
+  [efficientnet_b0_finetune] epoch  17/30 | loss 1.131 | train 1.000 | val top1 0.160 top5 0.460 | 11.0s
+  [efficientnet_b0_finetune] early stopping (pas d'amélioration depuis 8 epochs)
+
+>>> mobilenet_v3_finetune
+  [mobilenet_v3_finetune] epoch   1/30 | loss 3.971 | train 0.093 | val top1 0.020 top5 0.120 | 8.0s
+  [mobilenet_v3_finetune] epoch   2/30 | loss 3.509 | train 0.207 | val top1 0.020 top5 0.180 | 12.9s
+  [mobilenet_v3_finetune] epoch   3/30 | loss 3.059 | train 0.280 | val top1 0.020 top5 0.200 | 19.7s
+  [mobilenet_v3_finetune] epoch   4/30 | loss 2.521 | train 0.333 | val top1 0.020 top5 0.280 | 13.0s
+  [mobilenet_v3_finetune] epoch   5/30 | loss 1.829 | train 0.467 | val top1 0.060 top5 0.320 | 9.7s
+  [mobilenet_v3_finetune] epoch   6/30 | loss 1.325 | train 0.473 | val top1 0.080 top5 0.280 | 7.7s
+  [mobilenet_v3_finetune] epoch   7/30 | loss 1.033 | train 0.553 | val top1 0.120 top5 0.280 | 8.2s
+  [mobilenet_v3_finetune] epoch   8/30 | loss 0.976 | train 0.627 | val top1 0.080 top5 0.300 | 13.1s
+  [mobilenet_v3_finetune] epoch   9/30 | loss 0.970 | train 0.700 | val top1 0.160 top5 0.280 | 13.3s
+  [mobilenet_v3_finetune] epoch  10/30 | loss 0.930 | train 0.680 | val top1 0.140 top5 0.360 | 12.3s
+  [mobilenet_v3_finetune] epoch  11/30 | loss 0.903 | train 0.780 | val top1 0.120 top5 0.320 | 8.7s
+  [mobilenet_v3_finetune] epoch  12/30 | loss 0.856 | train 0.933 | val top1 0.140 top5 0.320 | 7.1s
+  [mobilenet_v3_finetune] epoch  13/30 | loss 0.857 | train 0.967 | val top1 0.180 top5 0.320 | 7.0s
+  [mobilenet_v3_finetune] epoch  14/30 | loss 0.838 | train 0.967 | val top1 0.180 top5 0.380 | 7.3s
+  [mobilenet_v3_finetune] epoch  15/30 | loss 0.828 | train 0.973 | val top1 0.220 top5 0.360 | 12.5s
+  [mobilenet_v3_finetune] epoch  16/30 | loss 0.810 | train 0.980 | val top1 0.220 top5 0.400 | 10.0s
+  [mobilenet_v3_finetune] epoch  17/30 | loss 0.807 | train 0.993 | val top1 0.220 top5 0.400 | 7.3s
+  [mobilenet_v3_finetune] epoch  18/30 | loss 0.807 | train 0.993 | val top1 0.200 top5 0.420 | 10.0s
+  [mobilenet_v3_finetune] epoch  19/30 | loss 0.795 | train 0.993 | val top1 0.200 top5 0.380 | 15.5s
+  [mobilenet_v3_finetune] epoch  20/30 | loss 0.796 | train 0.993 | val top1 0.200 top5 0.380 | 13.5s
+  [mobilenet_v3_finetune] epoch  21/30 | loss 0.794 | train 0.993 | val top1 0.220 top5 0.420 | 10.3s
+  [mobilenet_v3_finetune] epoch  22/30 | loss 0.785 | train 0.993 | val top1 0.220 top5 0.440 | 7.1s
+  [mobilenet_v3_finetune] epoch  23/30 | loss 0.788 | train 1.000 | val top1 0.240 top5 0.420 | 7.5s
+  [mobilenet_v3_finetune] epoch  24/30 | loss 0.790 | train 1.000 | val top1 0.240 top5 0.420 | 7.1s
+  [mobilenet_v3_finetune] epoch  25/30 | loss 0.788 | train 1.000 | val top1 0.220 top5 0.420 | 7.2s
+  [mobilenet_v3_finetune] epoch  26/30 | loss 0.779 | train 1.000 | val top1 0.220 top5 0.420 | 8.5s
+  [mobilenet_v3_finetune] epoch  27/30 | loss 0.785 | train 1.000 | val top1 0.220 top5 0.400 | 14.4s
+  [mobilenet_v3_finetune] epoch  28/30 | loss 0.788 | train 1.000 | val top1 0.220 top5 0.400 | 15.0s
+  [mobilenet_v3_finetune] epoch  29/30 | loss 0.789 | train 1.000 | val top1 0.240 top5 0.380 | 16.2s
+  [mobilenet_v3_finetune] epoch  30/30 | loss 0.778 | train 1.000 | val top1 0.260 top5 0.380 | 14.5s
+
+>>> resnet50_ncm
+  [resnet50_ncm] val top1 0.140 | test top1 0.100 top5 0.240
+
+>>> facenet_ncm
+  [facenet_ncm] ignoré : `pip install facenet-pytorch` pour l'activer.
+
+=== RÉSULTATS DU BENCHMARK ===
+              experiment       strategy  best_epoch  val_top1  val_top5  test_top1  test_top5  params_total  params_trainable  train_time_s
+   mobilenet_v3_finetune       finetune          30      0.26      0.38       0.28       0.46       4266082           4266082         324.5
+efficientnet_b0_finetune       finetune           9      0.18      0.42       0.22       0.42       4071598           4071598         367.6
+       resnet18_finetune       finetune          17      0.24      0.42       0.18       0.32      11202162          11202162         554.0
+  efficientnet_b0_frozen         frozen          12      0.22      0.30       0.16       0.24       4071598             64050         193.8
+            resnet50_ncm embeddings+NCM           0      0.14      0.30       0.10       0.24      23508032                 0          46.3
+         resnet18_frozen         frozen           9      0.12      0.20       0.06       0.24      11202162             25650         215.6
+             cnn_scratch        scratch          18      0.12      0.24       0.06       0.16        401746            401746         350.7
+
+-> reports\benchmark\benchmark_results.csv et reports\benchmark\benchmark_results.png
+
+Visualiser : tensorboard --logdir runs  (puis http://localhost:6006)

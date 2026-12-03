@@ -1,0 +1,378 @@
+{
+  "total_class_dirs": 2476,
+  "empty_dirs_count": 0,
+  "empty_dirs_sample": [],
+  "nested_dirs_count": 0,
+  "nested_dirs_sample": [],
+  "root_files": [],
+  "total_valid_images": 10216,
+  "non_image_files_count": 0,
+  "non_image_files_sample": [],
+  "corrupted_files_count": 0,
+  "corrupted_files_sample": [],
+  "class_count_stats": {
+    "min": 1,
+    "p25": 4.0,
+    "median": 4.0,
+    "mean": 4.13,
+    "p75": 5.0,
+    "p90": 5.0,
+    "max": 5,
+    "classes_with_1_img": 79,
+    "classes_with_lt_5_imgs": 1304,
+    "classes_with_lt_10_imgs": 2476,
+    "classes_with_ge_10_imgs": 0,
+    "classes_with_ge_20_imgs": 0,
+    "classes_with_ge_30_imgs": 0,
+    "classes_with_ge_50_imgs": 0,
+    "top_20_classes": {
+      "Ömer Aşık": 5,
+      "A.J. Hammons": 5,
+      "Álex Abrines": 5,
+      "Zylan Cheatham": 5,
+      "A.J. Storr": 5,
+      "Zach Lofton": 5,
+      "Zach LaVine": 5,
+      "Zach Edey": 5,
+      "Zach Collins": 5,
+      "Zaccharie Risacher": 5,
+      "Yves Missi": 5,
+      "Yuta Watanabe": 5,
+      "Yuta Tabuse": 5,
+      "Yohan Traore": 5,
+      "Yi Jianlian": 5,
+      "Yaroslav Korolev": 5,
+      "Yao Ming": 5,
+      "Adou Thierro": 5,
+      "Adem Bona": 5,
+      "Ade Murkey": 5
+    },
+    "bottom_20_classes": {
+      "Josh Powell": 1,
+      "Jayden Williams": 1,
+      "Roger Powell": 1,
+      "Darko Miličić": 1,
+      "David Andersen": 1,
+      "Jorge Garbajosa": 1,
+      "Diamond Stone": 1,
+      "Robert Franks": 1,
+      "Jeremy Richardson": 1,
+      "Devin Brown": 1,
+      "Dick Barnett": 1,
+      "Josh Hall": 1,
+      "Rob Kurz": 1,
+      "Jerome James": 1,
+      "Jonathan Goode": 1,
+      "Jerome Beasley": 1,
+      "Adam Oumiddoch": 1,
+      "John Henson": 1,
+      "Amal McCaskill": 1,
+      "Aaron Miles": 1
+    }
+  },
+  "similar_class_names": {},
+  "non_ascii_classes_count": 105,
+  "non_ascii_classes_sample": [
+    "Aleksandar Radojević",
+    "Alen Smailagić",
+    "Alexis Ajinça",
+    "Anderson Varejão",
+    "Andris Biedriņš",
+    "Andrés Nocioni",
+    "Ante Žižić",
+    "Anžejs Pasečņiks",
+    "Boban Marjanović",
+    "Bogdan Bogdanović",
+    "Bojan Bogdanović",
+    "Boštjan Nachbar",
+    "Bruno Šundov",
+    "Cezary Trybański",
+    "Cristiano Felício",
+    "Dairis Bertāns",
+    "Damjan Rudež",
+    "Dario Šarić",
+    "Darko Miličić",
+    "Dennis Schröder"
+  ],
+  "extensions": {
+    ".jpg": 10184,
+    ".webp": 29,
+    ".png": 1,
+    ".jfif": 1,
+    ".jpe": 1
+  },
+  "pil_formats": {
+    "JPEG": 10202,
+    "WEBP": 13,
+    "PNG": 1
+  },
+  "ext_format_mismatch_count": 17,
+  "ext_format_mismatch_sample": [
+    {
+      "rel_path": "Daniel Ochefu\\Image_3.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Dylan Windler\\Image_5.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Elijah Fisher\\Image_5.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Elijah Millsap\\Image_2.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Facundo Campazzo\\Image_2.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Ja Morant\\Image_4.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Jason Terry\\Image_5.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Kai Sotto\\Image_1.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Lance Thomas\\Image_5.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Metta World Peace\\Image_3.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Mychal Mulder\\Image_1.jpe",
+      "ext": ".jpe",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Naz Mitrou-Long\\Image_5.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Nick Fazekas\\Image_3.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Terance Mann\\Image_1.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    },
+    {
+      "rel_path": "Torrey Craig\\Image_2.webp",
+      "ext": ".webp",
+      "pil_format": "JPEG"
+    }
+  ],
+  "color_modes": {
+    "RGB": 10214,
+    "P": 1,
+    "RGBA": 1
+  },
+  "animated_images_count": 0,
+  "grayscale_disguised_as_rgb_count": 30,
+  "nearly_blank_count": 0,
+  "nearly_blank_sample": [],
+  "dimensions": {
+    "width_min": 195,
+    "width_median": 256.0,
+    "width_max": 6015,
+    "height_min": 225,
+    "height_median": 256.0,
+    "height_max": 4898,
+    "unique_resolutions_count": 94,
+    "top_15_resolutions": {
+      "256x256": 10096,
+      "1200x675": 10,
+      "3200x1808": 4,
+      "1280x853": 4,
+      "1200x800": 4,
+      "534x712": 3,
+      "1000x600": 2,
+      "1999x1125": 2,
+      "1200x674": 2,
+      "1280x720": 2,
+      "537x716": 2,
+      "600x400": 2,
+      "2630x1480": 2,
+      "200x300": 1,
+      "540x410": 1
+    },
+    "tiny_images_lt_64px": 0,
+    "small_images_lt_128px": 0,
+    "huge_images_gt_2000px": 25,
+    "extreme_aspect_ratio_count": 0,
+    "aspect_ratio_min": 0.5598,
+    "aspect_ratio_median": 1.0,
+    "aspect_ratio_max": 2.0833
+  },
+  "filenames": {
+    "patterns": {
+      "image_N": 10216
+    },
+    "with_spaces": 0,
+    "with_non_ascii": 0,
+    "with_weird_chars": 0,
+    "sample_filenames": [
+      "Image_1.jpg",
+      "Image_2.jpg",
+      "Image_3.jpg",
+      "Image_4.jpg",
+      "Image_5.jpg",
+      "Image_1.jpg",
+      "Image_3.jpg",
+      "Image_4.jpg",
+      "Image_5.jpg",
+      "Image_2.jpg",
+      "Image_5.jpg",
+      "Image_1.jpg",
+      "Image_2.jpg",
+      "Image_3.jpg",
+      "Image_4.jpg",
+      "Image_5.jpg",
+      "Image_1.jpg",
+      "Image_2.jpg",
+      "Image_3.jpg",
+      "Image_4.jpg",
+      "Image_5.jpg",
+      "Image_1.jpg",
+      "Image_2.jpg",
+      "Image_3.jpg",
+      "Image_4.jpg"
+    ],
+    "sample_weird_filenames": []
+  },
+  "duplicates": {
+    "exact_same_class_groups": 12,
+    "exact_same_class_extra_files": 12,
+    "exact_cross_class_groups": 14,
+    "exact_cross_class_total_files": 28,
+    "cross_class_sample": [
+      [
+        "Damien Exum\\Image_3.jpg",
+        "Dante Exum\\Image_4.jpg"
+      ],
+      [
+        "Deividas Sabonis\\Image_1.jpg",
+        "Domantas Sabonis\\Image_2.jpg"
+      ],
+      [
+        "Deividas Sabonis\\Image_2.jpg",
+        "Deividas Sirvydis\\Image_2.jpg"
+      ],
+      [
+        "Glenn Robinson\\Image_4.jpg",
+        "Glenn Robinson III\\Image_3.jpg"
+      ],
+      [
+        "Glenn Robinson\\Image_5.jpg",
+        "Glenn Robinson III\\Image_5.jpg"
+      ],
+      [
+        "Isaiah Thomas\\Image_1.jpg",
+        "Isiah Thomas\\Image_5.jpg"
+      ],
+      [
+        "Jabari Smith\\Image_3.jpg",
+        "Jabari Smith Jr\\Image_3.jpg"
+      ],
+      [
+        "Jabari Smith\\Image_4.jpg",
+        "Jabari Smith Jr\\Image_4.jpg"
+      ],
+      [
+        "Jack Dellavedova\\Image_1.jpg",
+        "Matthew Dellavedova\\Image_1.jpg"
+      ],
+      [
+        "Juan Prigioni\\Image_2.jpg",
+        "Pablo Prigioni\\Image_3.jpg"
+      ],
+      [
+        "Juan Prigioni\\Image_5.jpg",
+        "Pablo Prigioni\\Image_4.jpg"
+      ],
+      [
+        "Luis Scola\\Image_4.jpg",
+        "Nicolas Scola\\Image_1.jpg"
+      ],
+      [
+        "Matt Hurt\\Image_1.jpg",
+        "Matthew Hurt\\Image_3.jpg"
+      ],
+      [
+        "Tyshawn Irving\\Image_4.jpg",
+        "Tyshawn Taylor\\Image_1.jpg"
+      ]
+    ],
+    "same_class_sample": [
+      [
+        "AJ Dybantsa\\Image_3.jpg",
+        "AJ Dybantsa\\Image_5.jpg"
+      ],
+      [
+        "Asa Newell\\Image_3.jpg",
+        "Asa Newell\\Image_4.jpg"
+      ],
+      [
+        "Corliss Williamson\\Image_1.jpg",
+        "Corliss Williamson\\Image_3.jpg"
+      ],
+      [
+        "Ed Davis\\Image_2.jpg",
+        "Ed Davis\\Image_5.jpg"
+      ],
+      [
+        "Jalen McDaniels\\Image_1.jpg",
+        "Jalen McDaniels\\Image_4.jpg"
+      ],
+      [
+        "Michael Kidd-Gilchrist\\Image_1.jpg",
+        "Michael Kidd-Gilchrist\\Image_4.jpg"
+      ],
+      [
+        "Mike James\\Image_2.jpg",
+        "Mike James\\Image_5.jpg"
+      ],
+      [
+        "Nathan Knight\\Image_2.jpg",
+        "Nathan Knight\\Image_5.jpg"
+      ],
+      [
+        "Nick Young\\Image_1.jpg",
+        "Nick Young\\Image_5.jpg"
+      ],
+      [
+        "Olivier-Maxence Prosper\\Image_2.jpg",
+        "Olivier-Maxence Prosper\\Image_5.jpg"
+      ]
+    ]
+  },
+  "channel_stats_rgb_0_255": {
+    "mean": [
+      100.97,
+      85.77,
+      82.22
+    ]
+  }
+}

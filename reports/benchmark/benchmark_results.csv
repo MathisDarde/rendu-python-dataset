@@ -1,0 +1,8 @@
+experiment,strategy,best_epoch,val_top1,val_top5,test_top1,test_top5,params_total,params_trainable,train_time_s
+mobilenet_v3_finetune,finetune,30,0.26,0.38,0.28,0.46,4266082,4266082,324.5
+efficientnet_b0_finetune,finetune,9,0.18,0.42,0.22,0.42,4071598,4071598,367.6
+resnet18_finetune,finetune,17,0.24,0.42,0.18,0.32,11202162,11202162,554.0
+efficientnet_b0_frozen,frozen,12,0.22,0.3,0.16,0.24,4071598,64050,193.8
+resnet50_ncm,embeddings+NCM,0,0.14,0.3,0.1,0.24,23508032,0,46.3
+resnet18_frozen,frozen,9,0.12,0.2,0.06,0.24,11202162,25650,215.6
+cnn_scratch,scratch,18,0.12,0.24,0.06,0.16,401746,401746,350.7
